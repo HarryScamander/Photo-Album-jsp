@@ -18,7 +18,7 @@ This is a simple web photo album built with **JSP + Servlet + JDBC + MySQL**, ru
 ## Database Setup
 Run this SQL in your MySQL:
 ```sql
-CREATE DATABASE photoalbum;
+CREATE DATABASE photoalbumdb;
 USE photoalbum;
 
 CREATE TABLE `user` (
