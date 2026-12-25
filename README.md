@@ -66,4 +66,3 @@ PhotoAlbum
 ## Note
 - Uploaded pictures store in `uploads` folder
 - This project uses Tomcat built-in Part API for file upload, no extra upload jar needed
-```
