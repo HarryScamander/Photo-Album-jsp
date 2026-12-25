@@ -67,8 +67,3 @@ PhotoAlbum
 - Uploaded pictures store in `uploads` folder
 - This project uses Tomcat built-in Part API for file upload, no extra upload jar needed
 ```
-
-Steps:
-1. Delete that strange long-named folder on GitHub (the separate wrong folder)
-2. Edit your `README.md` and paste this text
-3. Commit the change
